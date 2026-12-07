@@ -168,7 +168,7 @@
     "github_stable_version": "N/A",
     "github_stable_url": "https://github.com/opendatacube/odc-dscache",
     "github_stable_published_at": "N/A",
-    "conda_forge_version": "N/A",
+    "conda_forge_version": "1.9.1",
     "conda_forge_url": "https://anaconda.org/conda-forge/odc-dscache"
   },
   {
@@ -182,7 +182,7 @@
     "github_stable_version": "eodatasets3-1.9.9",
     "github_stable_url": "https://github.com/opendatacube/eo-datasets/releases/tag/eodatasets3-1.9.9",
     "github_stable_published_at": "2026-10-16T04:27:07Z",
-    "conda_forge_version": "N/A",
+    "conda_forge_version": "1.9.3",
     "conda_forge_url": "https://anaconda.org/conda-forge/eodatasets3"
   },
   {
