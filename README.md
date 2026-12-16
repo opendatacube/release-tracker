@@ -15,7 +15,7 @@ The `update_releases.py` script fetches the latest version information and gener
 | [odc-stac](https://pypi.org/project/odc-stac/0.5.3/) | 0.5.3 | 2026-07-30 | 0.5.3 | N/A |
 | [odc-stats](https://pypi.org/project/odc-stats/1.9.14/) | 1.9.14 | 2026-10-26 | 1.0.47 | N/A |
 | [odc-geo](https://pypi.org/project/odc-geo/0.5.4/) | 0.5.4 | 2026-11-02 | 0.5.4 | N/A |
-| [odc-algo](https://pypi.org/project/odc-algo/1.3.1/) | 1.3.1 | 2026-12-14 | 1.3.0 | N/A |
+| [odc-algo](https://pypi.org/project/odc-algo/1.3.1/) | 1.3.1 | 2026-12-14 | 1.3.1 | N/A |
 | [datacube-alchemist](https://pypi.org/project/datacube-alchemist/0.7.5/) | 0.7.5 | 2026-12-02 | N/A | N/A |
 | [datacube-ows](https://pypi.org/project/datacube-ows/1.9.20/) | 1.9.20 | 2026-11-26 | N/A | N/A |
 | [datacube-explorer](https://pypi.org/project/datacube-explorer/3.2.3/) | 3.2.3 | 2026-11-30 | N/A | N/A |
